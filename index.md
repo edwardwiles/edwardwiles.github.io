@@ -4,8 +4,6 @@ I am currently an Academy Scholar at the [Harvard Academy for International and 
 
 I am British and Canadian, which has given me a lifelong interest in international football, queuing, and apologising.<br><br>
 
-I am on the 2026-27 academic job market.<br><br>
-
 ---
 
 ### **Working Papers**
